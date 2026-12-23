@@ -1,0 +1,19 @@
+{
+  "name": "firecrawl-agent-local",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "description": "Local Firecrawl MCP plugin for Codex, Qoder, and DeepSeek Harness (DSH).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node ./scripts/smoke-test.mjs"
+  }
+}

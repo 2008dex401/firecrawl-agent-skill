@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "firecrawl_local": {
+      "type": "stdio",
+      "command": "${QODER_NODE_RUNTIME}",
+      "args": [
+        "${QODER_PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "FIRECRAWL_CLOUD": "off"
+      }
+    }
+  }
+}

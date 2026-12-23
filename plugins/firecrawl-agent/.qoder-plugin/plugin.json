@@ -1,0 +1,21 @@
+{
+  "name": "firecrawl-agent",
+  "version": "0.1.2",
+  "description": "Local Firecrawl web retrieval for coding agents, with proactive scraping, crawling, and site mapping through MCP.",
+  "displayName": "Firecrawl Local Agent",
+  "author": {
+    "name": "Local"
+  },
+  "homepage": "https://github.com/firecrawl/firecrawl",
+  "repository": "https://github.com/firecrawl/firecrawl",
+  "license": "MIT",
+  "keywords": [
+    "firecrawl",
+    "web",
+    "scrape",
+    "crawl",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.qoder.json",
+  "skills": "./skills/"
+}

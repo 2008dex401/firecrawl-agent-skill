@@ -1,0 +1,17 @@
+{
+  "name": "firecrawl-local",
+  "plugins": [
+    {
+      "name": "firecrawl-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/firecrawl-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Research"
+    }
+  ]
+}

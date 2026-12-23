@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "firecrawl_local": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "./server/index.mjs"
+      ],
+      "cwd": ".",
+      "env": {
+        "FIRECRAWL_CLOUD": "off"
+      }
+    }
+  }
+}

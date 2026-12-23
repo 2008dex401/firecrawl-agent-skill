@@ -1,0 +1,31 @@
+{
+  "name": "firecrawl-agent",
+  "version": "0.1.2",
+  "description": "Local Firecrawl web retrieval for coding agents, with proactive scraping, crawling, and site mapping through MCP.",
+  "author": {
+    "name": "Local"
+  },
+  "homepage": "https://github.com/firecrawl/firecrawl",
+  "repository": "https://github.com/firecrawl/firecrawl",
+  "license": "MIT",
+  "keywords": [
+    "firecrawl",
+    "web",
+    "scrape",
+    "crawl",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Firecrawl Local Agent",
+    "shortDescription": "Retrieve current web content with local Firecrawl",
+    "longDescription": "Proactively retrieve public web pages, documentation, and current facts through the local Firecrawl MCP server without using Firecrawl Cloud.",
+    "developerName": "Local",
+    "category": "Research",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://github.com/firecrawl/firecrawl"
+  }
+}

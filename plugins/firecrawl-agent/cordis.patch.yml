@@ -1,0 +1,19 @@
+- insert:
+    - id: firecrawl-mcp-bridge
+      name: "@deepseek-ai/dsh-mcp-client"
+      disabled: false
+      config:
+        serverName: firecrawl
+        transport: stdio
+        command: node
+        args:
+          - ./server/index.mjs
+        toolCallTimeoutMs: 180000
+        failOnStartupError: false
+        reconnect:
+          enabled: true
+          initialDelayMs: 500
+          maxDelayMs: 30000
+          maxAttempts: 10
+        env:
+          FIRECRAWL_CLOUD: "off"
